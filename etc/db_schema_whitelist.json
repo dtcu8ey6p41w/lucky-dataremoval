@@ -1,0 +1,17 @@
+{
+    "lucky_dataremoval_log": {
+        "column": {
+            "log_id": true,
+            "customer_id": true,
+            "anonymized_at": true,
+            "admin_user": true,
+            "summary": true
+        },
+        "index": {
+            "LUCKY_DATAREMOVAL_LOG_CUSTOMER_ID": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    }
+}

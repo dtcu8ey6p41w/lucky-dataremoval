@@ -1,0 +1,20 @@
+{
+    "name": "lucky/module-data-removal",
+    "description": "Gegevens verwijderen: anonymises a customer account from the admin customer page (account and orders are kept, personal data is wiped).",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1",
+        "magento/framework": "*",
+        "magento/module-backend": "*",
+        "magento/module-customer": "*",
+        "magento/module-sales": "*"
+    },
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {
+            "Lucky\\DataRemoval\\": ""
+        }
+    }
+}
